@@ -459,6 +459,8 @@ pre-commit install
 ## Next Steps
 
 - 📋 [Contributing Guidelines](Contributing) - Detailed contribution process
+- 📖 [Common Operations](https://github.com/NCAsterism/places2go/blob/develop/docs/processes/common_operations.md) - **Command reference guide**
+- 🤖 [Agent Guide](https://github.com/NCAsterism/places2go/blob/develop/AGENTS.md) - Behavioral guidelines for AI agents
 - 🧪 [Testing Guide](Testing) - Comprehensive testing documentation
 - 🏗️ [Architecture](Architecture) - System design and structure
 - 📊 [Roadmap](Roadmap) - Development timeline
